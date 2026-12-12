@@ -21,7 +21,7 @@ The data comes from a simulated US Air Force LAN with many kinds of intrusions. 
 - A Naive Bayes classifier written by hand, using the best-fit distributions from Milestone 2
 - Compared against scikit-learn's Gaussian, Multinomial and Bernoulli Naive Bayes, scored on accuracy, precision and recall
 
-**Extra** (`PCA_MS_3_EXTRA.py`)
+**Extra** (`PCA_Extra.py`)
 - Runs the same three scikit-learn models after scaling and PCA. It prints confusion matrices and plots ROC curves.
 
 ## Running it
@@ -38,7 +38,7 @@ Run each script from the repo folder so it can find `Train_data.csv`:
 python Milestone_1.py
 python Milestone_2.py
 python Milestone_3.py
-python PCA_MS_3_EXTRA.py
+python PCA_Extra.py
 ```
 
 Many of the steps in Milestones 1 and 2 are commented out at the bottom of each section. Uncomment the ones you want to run, because running them all at once makes a lot of plots.
@@ -46,5 +46,6 @@ Many of the steps in Milestones 1 and 2 are commented out at the bottom of each 
 ## Files
 
 - `Train_data.csv`, `Test_data.csv`: the dataset
-- `Project Description.docx`: the project brief
-- `Milestone 1.pdf`, `Milestone 2&3.pdf`, `Random_MS_3_Report.pdf`: our reports
+- `Project_Description.docx`: the project brief
+- `Milestone_1_Description.pdf`, `Milestone_2_3_Description.pdf`: the milestone briefs
+- `Milestone_3_Report.pdf`: our Milestone 3 report (Naive Bayes and PCA)
